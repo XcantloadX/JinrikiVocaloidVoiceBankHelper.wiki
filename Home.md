@@ -1,1 +1,1 @@
-Welcome to the JinrikiVocaloidVoiceBankHelper wiki!
+本 Wiki 不定时更新
